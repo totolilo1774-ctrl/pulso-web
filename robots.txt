@@ -17,4 +17,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://totolilo1774-ctrl.github.io/pulso-web/sitemap.xml
+Sitemap: https://pulso-editorial.vercel.app/sitemap.xml
