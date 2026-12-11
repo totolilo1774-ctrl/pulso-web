@@ -1,0 +1,26 @@
+# Pulso — Software local para escritores en español
+
+> Pulso es una suite de dos aplicaciones locales independientes creadas por Óscar Montejo para escritores, novelistas y editores en lengua española: **FolioCrítico** (informe editorial y taller de mejora) y **Detectame** (detector explicable de IA frente a literatura humana).
+
+## Qué hace cada aplicación
+
+### FolioCrítico (Windows)
+- Genera informes editoriales completos en local sobre novelas y ensayos en español (DOCX, EPUB, TXT, MD).
+- Evalúa ritmo narrativo, curva de tensión por capítulo, legibilidad (Fernández-Huerta), adverbios en -mente, repeticiones, balance diálogo/narración y continuidad de personajes.
+- Incluye un taller de mejora interactivo que salta al párrafo exacto de cada aviso para editar el libro dentro del programa y exportarlo actualizado.
+- Exporta el informe editorial a Word (.docx), PDF y TXT, e incluye un kit de publicación para Amazon KDP (sinopsis en texto o HTML y 7 palabras clave con contador de 50 caracteres).
+
+### Detectame (Windows y Android)
+- Detecta señales de texto generado por IA en obras literarias completas en español y explica el motivo con cifras comprobables frente a una base de millones de palabras de literatura humana (clásicos, novela anterior a 2022 y obras del propio autor).
+- **Modo Corrector:** subraya fragmentos sospechosos en borradores propios y propone hasta 3 alternativas humanas respetando el estilo e ironía del autor; nunca modifica texto sin permiso.
+- **Modo Juez:** evalúa textos ajenos y genera un informe pericial de pruebas exportable a PDF.
+- Admite libros completos en DOCX, EPUB, PDF y TXT.
+
+## Privacidad y modelo de ejecución
+- Ambas aplicaciones se ejecutan en local en el equipo del escritor.
+- Los manuscritos inéditos no se suben a servidores propios de Pulso ni se utilizan para entrenar modelos de IA.
+- La conexión con proveedores externos de IA es opcional y usa exclusivamente la clave privada del usuario.
+
+## Documentación disponible
+- Manual de FolioCrítico: /Manual-FolioCritico.pdf
+- Manual de Detectame: /Manual-Detectame.pdf

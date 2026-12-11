@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Motores de búsqueda y asistentes generativos (GEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://totolilo1774-ctrl.github.io/pulso-web/sitemap.xml

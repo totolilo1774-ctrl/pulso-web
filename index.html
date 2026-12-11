@@ -1,0 +1,2197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulso — Informe editorial de novelas y detector de IA en español | FolioCrítico y Detectame</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316325B'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23FAF8F4' stroke-width='3.5'/%3E%3Cpath d='M16 34c8-2 12 4 16 12 4-8 8-14 16-12' fill='none' stroke='%238BB4F7' stroke-width='3.5'/%3E%3C/svg%3E">
+  <meta name="description" content="Software local para escritores en español: informe editorial completo y taller de corrección con FolioCrítico, y detector explicable de IA con Detectame. Prueba 7 días.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Óscar Montejo">
+  <link rel="canonical" href="https://totolilo1774-ctrl.github.io/pulso-web/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Pulso">
+  <meta property="og:url" content="https://totolilo1774-ctrl.github.io/pulso-web/">
+  <meta property="og:title" content="Pulso — FolioCrítico y Detectame para escritores en español">
+  <meta property="og:description" content="Dos aplicaciones locales para revisar novelas y ensayos completos: informe editorial con taller interactivo y detector de IA explicable con cifras reales.">
+  <meta property="og:image" content="https://totolilo1774-ctrl.github.io/pulso-web/capturas/hero-desk.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pulso — FolioCrítico y Detectame">
+  <meta name="twitter:description" content="Informe editorial local para novelas y detector explicable de IA en español. Prueba completa de 7 días.">
+  <meta name="twitter:image" content="https://totolilo1774-ctrl.github.io/pulso-web/capturas/hero-desk.jpg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "name": "Pulso",
+          "founder": {
+            "@type": "Person",
+            "name": "Óscar Montejo"
+          },
+          "description": "Suite de software local para escritores en español compuesta por FolioCrítico (informe editorial y taller de mejora) y Detectame (detector de IA explicable frente a literatura humana).",
+          "inLanguage": "es"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "FolioCrítico",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Windows 10, Windows 11",
+          "softwareVersion": "1.0.0-beta",
+          "inLanguage": "es",
+          "description": "Aplicación local de análisis literario e informe editorial para novelas y ensayos en español. Evalúa ritmo narrativo, legibilidad, diálogos, repeticiones, continuidad de personajes y genera un kit de publicación para Amazon KDP.",
+          "featureList": [
+            "Informe editorial completo en local sin subir manuscritos a la nube",
+            "Rúbrica editorial senior con curva de tensión y ritmo por capítulo",
+            "Taller de mejora interactivo con salto directo al párrafo señalado",
+            "Exportación del informe a Word (.docx), PDF y TXT",
+            "Kit de publicación Amazon KDP con sinopsis y 7 palabras clave"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR",
+            "description": "Versión beta de prueba completa durante 7 días desde el primer arranque"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Detectame",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Windows 10, Windows 11, Android",
+          "softwareVersion": "3.3",
+          "inLanguage": "es",
+          "description": "Detector de IA explicable para textos literarios en español. Compara libros completos con una base de millones de palabras de literatura humana real y ofrece modo Corrector con propuestas humanas y modo Juez con informe en PDF.",
+          "featureList": [
+            "Explicación exacta con cifras verificables frente a literatura humana en español",
+            "Modo Corrector con hasta 3 propuestas de reescritura donde el autor elige siempre",
+            "Modo Juez para textos ajenos con informe pericial exportable a PDF",
+            "Procesamiento de libros completos en DOCX, EPUB, PDF y TXT",
+            "Disponible en Windows y Android"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR",
+            "description": "Versión de prueba completa durante 7 días desde el primer arranque"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Por qué Windows muestra el aviso «Windows protegió su PC» al instalar",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Es normal en versiones beta sin firma comercial de Microsoft. Pulsa Más información y después Ejecutar de todas formas."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Cómo instalar el archivo .apk de Detectame en Android",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Descarga Detectame-Prueba-7dias-3.3.4.apk y ábrelo desde Descargas. Si Android pide permiso para instalar aplicaciones externas, actívalo y continúa."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Cuándo empieza a contar la prueba de 7 días de Pulso",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La cuenta atrás arranca la primera vez que abres la aplicación instalada, no al descargar el instalador."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qué ocurre con la privacidad de los manuscritos inéditos",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ambas aplicaciones funcionan en local en tu ordenador. Tus textos no se suben a servidores propios ni entrenan modelos; solo se envían fragmentos a un proveedor externo si configuras tu propia clave en Ajustes."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #FAF8F4;
+      --paper-warm: #F2EFE9;
+      --white: #FFFFFF;
+      --midnight: #111620;
+      --midnight-raised: #192130;
+
+      --ink: #16181D;
+      --ink-2: #515660;
+      --ink-3: #7A808C;
+      --dark-ink: #F5F7FA;
+      --dark-2: #A7B1C2;
+      --dark-3: #7B8597;
+
+      --prussian: #16325B;
+      --prussian-hover: #0F2342;
+      --prussian-tint: #E9EFF8;
+      --prussian-light: #8BB4F7;
+
+      --proof-red: #B8292F;
+      --proof-red-tint: rgba(184, 41, 47, 0.1);
+      --proof-amber: #9A5B13;
+      --proof-amber-tint: rgba(154, 91, 19, 0.12);
+
+      --line: rgba(22, 24, 29, 0.08);
+      --line-strong: rgba(22, 24, 29, 0.15);
+      --dark-line: rgba(245, 247, 250, 0.12);
+
+      --r-sm: 8px;
+      --r-md: 12px;
+      --r-lg: 18px;
+      --r-pill: 999px;
+
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --font-display: "Instrument Serif", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    ::selection {
+      background-color: var(--prussian);
+      color: var(--white);
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    img, video { display: block; max-width: 100%; height: auto; }
+    button { font-family: inherit; cursor: pointer; }
+
+    :focus-visible {
+      outline: 2px solid var(--prussian);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(1240px, 100% - 56px);
+      margin-inline: auto;
+    }
+
+    @media (max-width: 680px) {
+      .container { width: calc(100% - 32px); }
+    }
+
+    /* Scroll reading progress hairline */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2.5px;
+      background-color: var(--prussian);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      z-index: 60;
+      pointer-events: none;
+    }
+
+    /* Motion keyframes */
+    @keyframes logoArrive {
+      from { opacity: 0; transform: rotate(-12deg) scale(0.92); }
+      to { opacity: 1; transform: rotate(0deg) scale(1); }
+    }
+
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      50% { transform: scale(1.06) translate3d(-1.2%, -0.8%, 0); }
+      100% { transform: scale(1) translate3d(0, 0, 0); }
+    }
+
+    @keyframes plateEnter {
+      from { opacity: 0.25; transform: scale(1.02); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes inkFlash {
+      0% { background-color: rgba(22, 50, 91, 0.26); }
+      100% { background-color: var(--prussian-tint); }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 620ms var(--ease), transform 620ms var(--ease);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== AIRY STICKY NAV ==================== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(250, 248, 244, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      height: 68px;
+    }
+
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .nav-brand img {
+      inline-size: 30px;
+      block-size: 30px;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .nav-brand span {
+      font-family: var(--font-display);
+      font-size: 26px;
+      line-height: 1;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-2);
+      text-decoration: none;
+      transition: color 150ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--prussian);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 22px;
+      border-radius: var(--r-pill);
+      border: 0;
+      background-color: var(--prussian);
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 150ms ease, transform 100ms ease-out;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--prussian-hover);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.97);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-strong);
+      background-color: var(--white);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 150ms ease, background-color 150ms ease, transform 100ms ease-out;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--prussian);
+      color: var(--prussian);
+    }
+
+    .btn-secondary:active {
+      transform: scale(0.97);
+    }
+
+    .nav-cta {
+      min-height: 38px;
+      padding: 0 18px;
+      font-size: 13.5px;
+    }
+
+    @media (max-width: 780px) {
+      .nav-links { display: none; }
+    }
+
+    /* ==================== BALANCED CINEMATIC HERO ==================== */
+    .hero {
+      padding-block: clamp(48px, 6.5vw, 88px) clamp(56px, 7.5vw, 104px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 980px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+        gap: 56px;
+      }
+    }
+
+    .hero-brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .hero-logo {
+      inline-size: clamp(64px, 6.8vw, 88px);
+      block-size: clamp(64px, 6.8vw, 88px);
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      flex-shrink: 0;
+      animation: logoArrive 700ms var(--ease) both;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(64px, 8.2vw, 108px);
+      font-weight: 400;
+      line-height: 0.9;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      animation: riseIn 680ms var(--ease) 80ms both;
+    }
+
+    .hero-lead {
+      margin: 0 0 28px;
+      max-width: 46ch;
+      font-size: clamp(17px, 1.65vw, 19.5px);
+      line-height: 1.55;
+      color: var(--ink-2);
+      animation: riseIn 680ms var(--ease) 160ms both;
+    }
+
+    .hero-lead strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+      animation: riseIn 680ms var(--ease) 220ms both;
+    }
+
+    .hero-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-3);
+      animation: riseIn 680ms var(--ease) 280ms both;
+    }
+
+    /* Hero Media Stage (supports hero-desk.mp4 seamlessly + Ken Burns photo fallback) */
+    .hero-media {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      background-color: #161412;
+      aspect-ratio: 16 / 10;
+      box-shadow: 0 28px 68px rgba(22, 24, 29, 0.14), 0 4px 14px rgba(22, 24, 29, 0.06);
+      animation: riseIn 780ms var(--ease) 140ms both;
+    }
+
+    .hero-media img,
+    .hero-media video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 64% 48%;
+    }
+
+    .hero-media img {
+      animation: kenBurns 22s ease-in-out infinite;
+    }
+
+    .hero-media video {
+      opacity: 0;
+      transition: opacity 420ms ease;
+    }
+
+    .hero-media video.is-ready {
+      opacity: 1;
+    }
+
+    .hero-media-caption {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      z-index: 2;
+      padding: 7px 14px;
+      border-radius: var(--r-pill);
+      background-color: rgba(17, 22, 32, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--white);
+      font-size: 12.5px;
+      font-weight: 500;
+    }
+
+    /* ==================== LIVE INTERACTIVE PROOF-SHEET ==================== */
+    .workbench-band {
+      background-color: var(--white);
+      padding-block: clamp(68px, 8vw, 112px);
+      border-block: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px 40px;
+      margin-bottom: 36px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(36px, 4.4vw, 56px);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      max-width: 18ch;
+    }
+
+    .section-head p {
+      margin: 0;
+      max-width: 46ch;
+      font-size: 16px;
+      color: var(--ink-2);
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      padding: 4px;
+      border-radius: var(--r-pill);
+      background-color: var(--paper-warm);
+    }
+
+    .mode-btn {
+      min-height: 38px;
+      padding: 0 18px;
+      border: 0;
+      border-radius: var(--r-pill);
+      background: transparent;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-2);
+      transition: background-color 180ms var(--ease), color 180ms var(--ease), box-shadow 180ms var(--ease);
+    }
+
+    .mode-btn[aria-pressed="true"] {
+      background-color: var(--white);
+      color: var(--prussian);
+      box-shadow: 0 2px 8px rgba(22, 24, 29, 0.08);
+    }
+
+    .workbench-card {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      background-color: var(--paper);
+      box-shadow: 0 18px 50px rgba(22, 24, 29, 0.06);
+      border: 1px solid var(--line);
+    }
+
+    @media (min-width: 940px) {
+      .workbench-card {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+      }
+    }
+
+    .proof-page {
+      padding: clamp(28px, 4vw, 48px);
+      background-color: #FFFDF9;
+    }
+
+    @media (min-width: 940px) {
+      .proof-page {
+        border-right: 1px solid var(--line);
+      }
+    }
+
+    .proof-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding-bottom: 14px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--line);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+
+    .proof-prose {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(18px, 1.75vw, 20.5px);
+      line-height: 1.78;
+      color: var(--ink);
+    }
+
+    .proof-prose p {
+      margin: 0 0 18px;
+    }
+
+    .proof-prose p:last-child {
+      margin-bottom: 0;
+    }
+
+    .mark-btn {
+      display: inline;
+      padding: 2px 5px;
+      margin: 0;
+      border: 0;
+      border-radius: 4px;
+      font: inherit;
+      color: inherit;
+      background: transparent;
+      border-bottom: 2px solid transparent;
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+
+    .mark-btn--folio {
+      background-color: var(--proof-amber-tint);
+      border-bottom-color: var(--proof-amber);
+    }
+
+    .mark-btn--detectame {
+      background-color: var(--proof-red-tint);
+      border-bottom-color: var(--proof-red);
+    }
+
+    .mark-btn[aria-current="true"] {
+      background-color: var(--prussian);
+      color: var(--white);
+      border-bottom-color: var(--prussian);
+    }
+
+    .mark-fixed {
+      background-color: var(--prussian-tint);
+      border-bottom: 2px solid var(--prussian);
+      animation: inkFlash 700ms var(--ease);
+    }
+
+    .margin-inspector {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(24px, 3.5vw, 36px);
+      background-color: var(--paper);
+    }
+
+    .inspector-tag {
+      margin: 0 0 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--prussian);
+    }
+
+    .inspector-tag--red {
+      color: var(--proof-red);
+    }
+
+    .inspector-heading {
+      margin: 0 0 10px;
+      font-family: var(--font-display);
+      font-size: 30px;
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+    }
+
+    .inspector-body {
+      margin: 0 0 20px;
+      font-size: 14.5px;
+      color: var(--ink-2);
+    }
+
+    .inspector-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .metric-pill {
+      padding: 12px 14px;
+      border-radius: var(--r-md);
+      background-color: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .metric-pill span {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-3);
+      margin-bottom: 2px;
+    }
+
+    .metric-pill strong {
+      font-size: 15.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .rewrite-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .rewrite-option {
+      display: block;
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--line-strong);
+      background-color: var(--white);
+      text-align: left;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--ink);
+      transition: border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .rewrite-option:hover {
+      border-color: var(--prussian);
+      background-color: var(--prussian-tint);
+    }
+
+    .rewrite-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--prussian);
+      margin-bottom: 3px;
+    }
+
+    .inspector-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+      color: var(--ink-3);
+    }
+
+    .reset-btn {
+      padding: 6px 14px;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-strong);
+      background-color: var(--white);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: border-color 140ms ease, color 140ms ease;
+    }
+
+    .reset-btn:hover {
+      border-color: var(--prussian);
+      color: var(--prussian);
+    }
+
+    /* ==================== APP SHOWCASE CHAPTERS (NO DUPLICATE REEL) ==================== */
+    .showcase-band {
+      padding-block: clamp(72px, 8.5vw, 120px);
+    }
+
+    .showcase-band--light {
+      background-color: var(--paper);
+      color: var(--ink);
+    }
+
+    .showcase-band--dark {
+      background-color: var(--midnight);
+      color: var(--dark-ink);
+    }
+
+    .showcase-band--dark .section-head p {
+      color: var(--dark-2);
+    }
+
+    .showcase-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .showcase-band--dark .btn-primary {
+      background-color: var(--white);
+      color: var(--midnight);
+    }
+
+    .showcase-band--dark .btn-primary:hover {
+      background-color: var(--prussian-light);
+      color: var(--midnight);
+    }
+
+    .showcase-band--dark .btn-secondary {
+      background-color: transparent;
+      border-color: var(--dark-line);
+      color: var(--dark-ink);
+    }
+
+    .showcase-band--dark .btn-secondary:hover {
+      border-color: var(--white);
+      color: var(--white);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (min-width: 1020px) {
+      .gallery-grid {
+        grid-template-columns: minmax(0, 1.62fr) minmax(0, 0.78fr);
+        gap: 36px;
+      }
+
+      .gallery-grid--reverse {
+        grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.62fr);
+      }
+
+      .gallery-grid--reverse .plate-col { order: 2; }
+      .gallery-grid--reverse .selector-col { order: 1; }
+    }
+
+    .plate-figure {
+      margin: 0;
+    }
+
+    .plate-frame {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      background-color: #0D1017;
+      box-shadow: 0 24px 60px rgba(17, 22, 32, 0.14);
+      transition: transform 320ms var(--ease);
+      transform-style: preserve-3d;
+    }
+
+    .showcase-band--dark .plate-frame {
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.5);
+      border: 1px solid var(--dark-line);
+    }
+
+    .plate-frame img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top center;
+      cursor: zoom-in;
+    }
+
+    .plate-frame img.is-switching {
+      animation: plateEnter 440ms var(--ease) both;
+    }
+
+    .plate-zoom {
+      position: absolute;
+      right: 16px;
+      bottom: 18px;
+      min-height: 34px;
+      padding: 0 14px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--r-pill);
+      background-color: rgba(17, 22, 32, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: var(--white);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background-color 150ms ease;
+    }
+
+    .plate-zoom:hover {
+      background-color: var(--prussian);
+      border-color: var(--prussian);
+    }
+
+    .plate-progress {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      background-color: rgba(255, 255, 255, 0.14);
+      pointer-events: none;
+    }
+
+    .plate-progress-fill {
+      height: 100%;
+      width: 100%;
+      background-color: var(--prussian-light);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+    }
+
+    .plate-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .showcase-band--dark .plate-bar {
+      color: var(--dark-2);
+    }
+
+    .plate-bar strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .showcase-band--dark .plate-bar strong {
+      color: var(--dark-ink);
+    }
+
+    .auto-toggle {
+      padding: 6px 14px;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-strong);
+      background-color: transparent;
+      color: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .showcase-band--dark .auto-toggle {
+      border-color: var(--dark-line);
+    }
+
+    .auto-toggle:hover {
+      border-color: var(--prussian);
+      background-color: var(--prussian-tint);
+      color: var(--prussian);
+    }
+
+    .showcase-band--dark .auto-toggle:hover {
+      border-color: var(--prussian-light);
+      background-color: rgba(139, 180, 247, 0.14);
+      color: var(--dark-ink);
+    }
+
+    /* Clean Selector Column */
+    .selector-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .screen-tab {
+      display: grid;
+      grid-template-columns: 84px 1fr;
+      gap: 14px;
+      align-items: center;
+      padding: 12px;
+      border-radius: var(--r-md);
+      border: 1px solid transparent;
+      background-color: transparent;
+      text-align: left;
+      color: inherit;
+      transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
+    }
+
+    .screen-tab:hover {
+      background-color: rgba(22, 24, 29, 0.04);
+    }
+
+    .showcase-band--dark .screen-tab:hover {
+      background-color: rgba(245, 247, 250, 0.05);
+    }
+
+    .screen-tab[aria-pressed="true"] {
+      background-color: var(--white);
+      border-color: var(--line-strong);
+      box-shadow: 0 8px 24px rgba(22, 24, 29, 0.06);
+    }
+
+    .showcase-band--dark .screen-tab[aria-pressed="true"] {
+      background-color: var(--midnight-raised);
+      border-color: rgba(139, 180, 247, 0.45);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .screen-tab img {
+      width: 84px;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 6px;
+    }
+
+    .screen-tab-title {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .screen-tab-desc {
+      display: block;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--ink-2);
+    }
+
+    .showcase-band--dark .screen-tab-desc {
+      color: var(--dark-2);
+    }
+
+    /* ==================== DOWNLOADS & MANUALS ==================== */
+    .release-band {
+      background-color: var(--white);
+      padding-block: clamp(72px, 8.5vw, 116px);
+      border-top: 1px solid var(--line);
+    }
+
+    .release-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .release-grid {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+        gap: 64px;
+      }
+    }
+
+    .file-ledger {
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .file-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .file-name {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .file-meta {
+      display: block;
+      font-size: 13px;
+      color: var(--ink-3);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .file-actions {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-sm {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 0 15px;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-strong);
+      background-color: var(--paper);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+    }
+
+    .btn-sm:hover {
+      border-color: var(--prussian);
+      color: var(--prussian);
+    }
+
+    .btn-sm--fill {
+      background-color: var(--prussian);
+      border-color: var(--prussian);
+      color: var(--white);
+    }
+
+    .btn-sm--fill:hover {
+      background-color: var(--prussian-hover);
+      color: var(--white);
+    }
+
+    .notes-box {
+      padding: 28px;
+      border-radius: var(--r-lg);
+      background-color: var(--paper);
+    }
+
+    .notes-box h3 {
+      margin: 0 0 16px;
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 400;
+      line-height: 1.05;
+    }
+
+    .notes-accordion details {
+      border-top: 1px solid var(--line);
+    }
+
+    .notes-accordion summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-block: 16px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .notes-accordion summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .notes-accordion summary::after {
+      content: "+";
+      font-size: 19px;
+      font-weight: 400;
+      color: var(--prussian);
+    }
+
+    .notes-accordion details[open] > summary::after {
+      content: "−";
+    }
+
+    .notes-accordion details::details-content {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      contain: layout;
+    }
+
+    .notes-accordion details:not([open])::details-content {
+      block-size: 0;
+    }
+
+    .notes-body {
+      padding-bottom: 16px;
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .notes-body p { margin: 0; }
+
+    .notes-body code {
+      padding: 2px 6px;
+      border-radius: 5px;
+      background-color: var(--white);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    /* Author Note & Beta Feedback Band */
+    .feedback-band {
+      background-color: var(--paper);
+      padding-block: clamp(64px, 7.5vw, 96px);
+      border-top: 1px solid var(--line);
+    }
+
+    .feedback-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    @media (min-width: 920px) {
+      .feedback-grid {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: 56px;
+      }
+    }
+
+    .author-note h2 {
+      margin: 0 0 14px;
+      font-family: var(--font-display);
+      font-size: clamp(34px, 3.8vw, 48px);
+      font-weight: 400;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+    }
+
+    .author-note p {
+      margin: 0 0 16px;
+      font-size: 15.5px;
+      color: var(--ink-2);
+      max-width: 46ch;
+    }
+
+    .author-sign {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .author-sign span {
+      display: block;
+      font-size: 12.5px;
+      color: var(--ink-3);
+    }
+
+    .feedback-form {
+      padding: 28px;
+      border-radius: var(--r-lg);
+      background-color: var(--white);
+      border: 1px solid var(--line);
+      box-shadow: 0 14px 38px rgba(22, 24, 29, 0.05);
+      display: grid;
+      gap: 16px;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--line-strong);
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--prussian);
+      background-color: var(--white);
+    }
+
+    .field textarea {
+      min-height: 104px;
+      resize: vertical;
+    }
+
+    .feedback-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .feedback-status {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--prussian);
+      min-height: 20px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--paper-warm);
+      border-top: 1px solid var(--line);
+      padding-block: 32px;
+      font-size: 13.5px;
+      color: var(--ink-3);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+    }
+
+    .footer-inner p { margin: 0; }
+
+    /* Native Modals (Image Lightbox + PDF Reader) */
+    dialog.modal {
+      width: min(1240px, 94vw);
+      max-height: 92vh;
+      padding: 0;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--r-lg);
+      background-color: var(--white);
+      color: var(--ink);
+      overflow: hidden;
+      box-shadow: 0 32px 90px rgba(17, 22, 32, 0.35);
+    }
+
+    dialog.modal::backdrop {
+      background-color: rgba(17, 22, 32, 0.78);
+      backdrop-filter: blur(5px);
+    }
+
+    .modal-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 20px;
+      background-color: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .modal-bar h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 400;
+    }
+
+    .modal-bar-actions {
+      display: inline-flex;
+      gap: 8px;
+    }
+
+    .modal-figure {
+      margin: 0;
+      background-color: #0D1017;
+    }
+
+    .modal-figure img {
+      width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+    }
+
+    .modal-figure figcaption {
+      padding: 14px 20px;
+      background-color: var(--paper);
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .pdf-frame {
+      width: 100%;
+      height: 78vh;
+      border: 0;
+      display: block;
+      background-color: #24272D;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-logo,
+      .hero-title,
+      .hero-lead,
+      .hero-actions,
+      .hero-facts,
+      .hero-media,
+      .hero-media img,
+      .plate-frame img.is-switching {
+        animation: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .plate-frame { transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="nav-brand" href="#inicio">
+        <img src="./capturas/pulso-logo.jpg" alt="" width="30" height="30">
+        <span>Pulso</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="#prueba-viva">Prueba interactiva</a></li>
+          <li><a href="#foliocritico">FolioCrítico</a></li>
+          <li><a href="#detectame">Detectame</a></li>
+          <li><a href="#descargas">Descargas y manuales</a></li>
+          <li><a href="#feedback">Enviar feedback</a></li>
+        </ul>
+      </nav>
+      <a class="btn-primary nav-cta" href="#descargas">Descargar Betas</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Balanced Editorial Hero with Ready Video Slot -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-brand-lockup">
+            <img class="hero-logo" src="./capturas/pulso-logo.jpg" alt="Emblema editorial de Pulso" width="88" height="88" fetchpriority="high">
+            <h1 class="hero-title">Pulso.</h1>
+          </div>
+          <p class="hero-lead">
+            Dos herramientas locales para escritores en español: <strong>FolioCrítico</strong> mide el pulso narrativo de tu novela y <strong>Detectame</strong> comprueba el pulso humano de tu prosa.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#descargas">Descargar pruebas de 7 días</a>
+            <a class="btn-secondary" href="#prueba-viva">Probar demostración</a>
+          </div>
+          <div class="hero-facts">
+            <span>Windows y Android</span>
+            <span>100 % en tu ordenador</span>
+            <span>Manuales PDF incluidos</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="./capturas/hero-desk.jpg" alt="Manuscrito en papel crema y pluma estilográfica sobre mesa de nogal" width="1408" height="768" fetchpriority="high">
+          <video id="hero-video" autoplay muted loop playsinline poster="./capturas/hero-desk.jpg" aria-hidden="true">
+            <source src="./capturas/hero-desk.mp4" type="video/mp4">
+          </video>
+          <span class="hero-media-caption">Edición beta de evaluación · 7 días completos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Interactive Proof-Sheet -->
+    <section class="workbench-band reveal" id="prueba-viva" aria-labelledby="workbench-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="workbench-heading">Prueba cómo leen un borrador antes de instalar nada</h2>
+          </div>
+          <div class="mode-switch" role="group" aria-label="Elegir herramienta en la demostración">
+            <button type="button" class="mode-btn" aria-pressed="true" data-demo-mode="folio">Ver con FolioCrítico</button>
+            <button type="button" class="mode-btn" aria-pressed="false" data-demo-mode="detectame">Ver con Detectame</button>
+          </div>
+        </div>
+
+        <div class="workbench-card">
+          <div class="proof-page">
+            <div class="proof-meta">
+              <span>Galerada de muestra · Capítulo IV</span>
+              <span>Haz clic en un fragmento marcado</span>
+            </div>
+            <div class="proof-prose" data-demo-prose></div>
+          </div>
+
+          <aside class="margin-inspector" aria-live="polite" data-demo-inspector></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FolioCrítico Showcase (Light) -->
+    <section class="showcase-band showcase-band--light reveal" id="foliocritico" aria-labelledby="folio-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="folio-heading">FolioCrítico</h2>
+          </div>
+          <div>
+            <p>Diagnóstico editorial completo y taller de mejora capítulo a capítulo. Detecta caídas de ritmo, repeticiones y continuidad de personajes, y te deja corregir el texto sin salir del programa.</p>
+            <div class="showcase-cta-row">
+              <a class="btn-primary" href="https://github.com/totolilo1774-ctrl/pulso-web/releases/download/beta-v1/FolioCritico-Beta-Setup-1.0.0.exe" download>Descargar Windows (86,7 MB)</a>
+              <button type="button" class="btn-secondary" data-pdf-open="./Manual-FolioCritico.pdf" data-pdf-title="Manual de FolioCrítico (PDF)">Leer manual aquí</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-grid" data-contact-gallery>
+          <div class="plate-col">
+            <figure class="plate-figure">
+              <div class="plate-frame" data-plate-frame>
+                <img src="./capturas/folio-informe.png" alt="Informe editorial de FolioCrítico" width="1360" height="850" loading="lazy" data-plate-img>
+                <button type="button" class="plate-zoom" data-plate-zoom>Ampliar pantalla</button>
+                <div class="plate-progress" aria-hidden="true"><div class="plate-progress-fill" data-plate-progress></div></div>
+              </div>
+              <figcaption class="plate-bar">
+                <span data-plate-cap><strong>Informe editorial:</strong> Valoración global del manuscrito, fortalezas, alertas estructurales y exportación a Word, PDF o TXT.</span>
+                <button type="button" class="auto-toggle" data-plate-auto aria-pressed="false">Pausar pase</button>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="selector-col" role="group" aria-label="Pantallas de FolioCrítico">
+            <button type="button" class="screen-tab" aria-pressed="true"
+              data-src="./capturas/folio-informe.png"
+              data-title="Informe editorial"
+              data-desc="Valoración global del manuscrito, fortalezas, alertas estructurales y exportación a Word, PDF o TXT.">
+              <img src="./capturas/folio-informe.png" alt="" width="1360" height="850" loading="lazy">
+              <span>
+                <span class="screen-tab-title">Informe editorial</span>
+                <span class="screen-tab-desc">Veredicto global y exportación a Word, PDF y texto.</span>
+              </span>
+            </button>
+
+            <button type="button" class="screen-tab" aria-pressed="false"
+              data-src="./capturas/folio-rubrica.png"
+              data-title="Rúbrica y ritmo"
+              data-desc="Curva de tensión narrativa por capítulo, legibilidad en español y criterios de mesa editorial.">
+              <img src="./capturas/folio-rubrica.png" alt="" width="1360" height="850" loading="lazy">
+              <span>
+                <span class="screen-tab-title">Rúbrica y ritmo</span>
+                <span class="screen-tab-desc">Gráficos de tensión, exposición y legibilidad.</span>
+              </span>
+            </button>
+
+            <button type="button" class="screen-tab" aria-pressed="false"
+              data-src="./capturas/folio-taller.png"
+              data-title="Taller de mejora"
+              data-desc="Salto directo al párrafo exacto de cada aviso para editar el libro dentro de la aplicación.">
+              <img src="./capturas/folio-taller.png" alt="" width="1360" height="850" loading="lazy">
+              <span>
+                <span class="screen-tab-title">Taller de mejora</span>
+                <span class="screen-tab-desc">Edición directa sobre el párrafo señalado.</span>
+              </span>
+            </button>
+
+            <button type="button" class="screen-tab" aria-pressed="false"
+              data-src="./capturas/folio-kdp.png"
+              data-title="Kit Amazon KDP"
+              data-desc="Sinopsis en texto o HTML para Amazon, siete palabras clave con contador y guiones promocionales.">
+              <img src="./capturas/folio-kdp.png" alt="" width="1360" height="850" loading="lazy">
+              <span>
+                <span class="screen-tab-title">Kit Amazon KDP</span>
+                <span class="screen-tab-desc">Sinopsis comercial y 7 palabras clave con contador.</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detectame Showcase (Deep Prussian Midnight) -->
+    <section class="showcase-band showcase-band--dark reveal" id="detectame" aria-labelledby="detectame-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="detectame-heading">Detectame</h2>
+          </div>
+          <div>
+            <p>Detector de IA para literatura en español. Compara libros completos con millones de palabras de literatura humana real y explica con cifras verificables qué rasgos despiertan la sospecha.</p>
+            <div class="showcase-cta-row">
+              <a class="btn-primary" href="https://github.com/totolilo1774-ctrl/pulso-web/releases/download/beta-v1/Detectame-Prueba-7dias-3.3.0.exe" download>Windows (62,2 MB)</a>
+              <a class="btn-secondary" href="https://github.com/totolilo1774-ctrl/pulso-web/releases/download/beta-v1/Detectame-Prueba-7dias-3.3.4.apk" download>Android .apk (11,7 MB)</a>
+              <button type="button" class="btn-secondary" data-pdf-open="./Manual-Detectame.pdf" data-pdf-title="Manual de Detectame (PDF)">Leer manual aquí</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-grid gallery-grid--reverse" data-contact-gallery>
+          <div class="plate-col">
+            <figure class="plate-figure">
+              <div class="plate-frame" data-plate-frame>
+                <img src="./capturas/detectame-corrector.png" alt="Modo Corrector de Detectame" width="1360" height="850" loading="lazy" data-plate-img>
+                <button type="button" class="plate-zoom" data-plate-zoom>Ampliar pantalla</button>
+                <div class="plate-progress" aria-hidden="true"><div class="plate-progress-fill" data-plate-progress></div></div>
+              </div>
+              <figcaption class="plate-bar">
+                <span data-plate-cap><strong>Modo Corrector:</strong> Subraya los pasajes que suenan mecánicos y explica con cifras por qué se apartan de la prosa humana.</span>
+                <button type="button" class="auto-toggle" data-plate-auto aria-pressed="false">Pausar pase</button>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="selector-col" role="group" aria-label="Pantallas de Detectame">
+            <button type="button" class="screen-tab" aria-pressed="true"
+              data-src="./capturas/detectame-corrector.png"
+              data-title="Modo Corrector"
+              data-desc="Subraya los pasajes que suenan mecánicos y explica con cifras por qué se apartan de la prosa humana.">
+              <img src="./capturas/detectame-corrector.png" alt="" width="1360" height="850" loading="lazy">
+              <span>
+                <span class="screen-tab-title">Modo Corrector</span>
+                <span class="screen-tab-desc">Evidencias por fragmento y 3 propuestas humanas.</span>
+              </span>
+            </button>
+
+            <button type="button" class="screen-tab" aria-pressed="false"
+              data-src="./capturas/detectame-juez.png"
+              data-title="Modo Juez"
+              data-desc="Evalúa textos ajenos con veredicto acotado, escala humana e informe de pruebas exportable a PDF.">
+              <img src="./capturas/detectame-juez.png" alt="" width="1360" height="850" loading="lazy">
+              <span>
+                <span class="screen-tab-title">Modo Juez</span>
+                <span class="screen-tab-desc">Veredicto razonado con informe pericial en PDF.</span>
+              </span>
+            </button>
+
+            <button type="button" class="screen-tab" aria-pressed="false"
+              data-src="./capturas/detectame-biblioteca.png"
+              data-title="Base literaria"
+              data-desc="Cinco capas separadas de clásicos, novela anterior a 2022, tus libros, traducciones e IA de control.">
+              <img src="./capturas/detectame-biblioteca.png" alt="" width="1360" height="850" loading="lazy">
+              <span>
+                <span class="screen-tab-title">Base literaria</span>
+                <span class="screen-tab-desc">Millones de palabras para respetar la ironía y tu voz.</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downloads & Installation Notes -->
+    <section class="release-band reveal" id="descargas" aria-labelledby="descargas-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="descargas-heading">Descargas y manuales</h2>
+          <p>Los cinco archivos de esta edición de prueba, listos para descargar o consultar directamente en pantalla.</p>
+        </div>
+
+        <div class="release-grid">
+          <div class="file-ledger">
+            <div class="file-row">
+              <div>
+                <span class="file-name">FolioCrítico Beta Setup 1.0.0.exe</span>
+                <span class="file-meta">Windows 10 y 11 · 86,7 MB · Prueba de 7 días</span>
+              </div>
+              <div class="file-actions">
+                <a class="btn-sm btn-sm--fill" href="https://github.com/totolilo1774-ctrl/pulso-web/releases/download/beta-v1/FolioCritico-Beta-Setup-1.0.0.exe" download>Descargar .exe</a>
+              </div>
+            </div>
+
+            <div class="file-row">
+              <div>
+                <span class="file-name">Detectame-Prueba-7dias-3.3.0.exe</span>
+                <span class="file-meta">Windows 10 y 11 · 62,2 MB · Prueba de 7 días</span>
+              </div>
+              <div class="file-actions">
+                <a class="btn-sm btn-sm--fill" href="https://github.com/totolilo1774-ctrl/pulso-web/releases/download/beta-v1/Detectame-Prueba-7dias-3.3.0.exe" download>Descargar .exe</a>
+              </div>
+            </div>
+
+            <div class="file-row">
+              <div>
+                <span class="file-name">Detectame-Prueba-7dias-3.3.4.apk</span>
+                <span class="file-meta">Android · 11,7 MB · Prueba de 7 días</span>
+              </div>
+              <div class="file-actions">
+                <a class="btn-sm" href="https://github.com/totolilo1774-ctrl/pulso-web/releases/download/beta-v1/Detectame-Prueba-7dias-3.3.4.apk" download>Descargar .apk</a>
+              </div>
+            </div>
+
+            <div class="file-row">
+              <div>
+                <span class="file-name">Manual-FolioCritico.pdf</span>
+                <span class="file-meta">Guía paso a paso · 423 KB</span>
+              </div>
+              <div class="file-actions">
+                <button type="button" class="btn-sm" data-pdf-open="./Manual-FolioCritico.pdf" data-pdf-title="Manual de FolioCrítico (PDF)">Leer aquí</button>
+                <a class="btn-sm" href="./Manual-FolioCritico.pdf" download>Guardar</a>
+              </div>
+            </div>
+
+            <div class="file-row">
+              <div>
+                <span class="file-name">Manual-Detectame.pdf</span>
+                <span class="file-meta">Guía paso a paso · 427 KB</span>
+              </div>
+              <div class="file-actions">
+                <button type="button" class="btn-sm" data-pdf-open="./Manual-Detectame.pdf" data-pdf-title="Manual de Detectame (PDF)">Leer aquí</button>
+                <a class="btn-sm" href="./Manual-Detectame.pdf" download>Guardar</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="notes-box">
+            <h3>Antes de instalar</h3>
+            <div class="notes-accordion">
+              <details open>
+                <summary>Aviso «Windows protegió su PC»</summary>
+                <div class="notes-body">
+                  <p>Es normal en versiones beta sin firma comercial de Microsoft. Pulsa <strong>Más información</strong> y después <strong>Ejecutar de todas formas</strong>.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Instalar el .apk en Android</summary>
+                <div class="notes-body">
+                  <p>Descarga <code>Detectame-Prueba-7dias-3.3.4.apk</code> y ábrelo desde Descargas. Si Android pide permiso para instalar aplicaciones externas, actívalo y continúa.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Cuándo empiezan los 7 días</summary>
+                <div class="notes-body">
+                  <p>La cuenta atrás arranca la primera vez que abres la aplicación instalada, no al descargar el instalador.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Privacidad de tus libros</summary>
+                <div class="notes-body">
+                  <p>Ambas apps funcionan en local en tu ordenador. Tus textos no se suben a servidores propios ni entrenan modelos; solo se envían fragmentos a un proveedor externo si configuras tu propia clave en Ajustes.</p>
+                </div>
+              </details>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <!-- Author Note & Beta Feedback -->
+    <section class="feedback-band reveal" id="feedback" aria-labelledby="feedback-heading">
+      <div class="container feedback-grid">
+        <div class="author-note">
+          <h2 id="feedback-heading">Tu opinión da forma a Pulso</h2>
+          <p>
+            Esta edición de 7 días es una prueba privada antes del lanzamiento. Lo que más ayuda ahora mismo es saber qué te ha resultado útil con tu propio manuscrito, qué te ha frenado o qué detalle echas en falta.
+          </p>
+          <p>
+            No hace falta escribir un informe largo: con dos líneas sinceras sobre lo que funciona y lo que chirría basta para mejorar la siguiente versión.
+          </p>
+          <div class="author-sign">
+            <strong>Óscar Montejo</strong>
+            <span>Autor y creador de Pulso · FolioCrítico y Detectame</span>
+          </div>
+        </div>
+
+        <form class="feedback-form" id="feedback-form">
+          <div class="field-row">
+            <div class="field">
+              <label for="fb-app">Aplicación probada</label>
+              <select id="fb-app" name="app">
+                <option value="FolioCrítico">FolioCrítico</option>
+                <option value="Detectame">Detectame</option>
+                <option value="Ambas (Pulso)">Ambas aplicaciones</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fb-type">Tipo de comentario</label>
+              <select id="fb-type" name="type">
+                <option value="Impresión general">Impresión general</option>
+                <option value="Sugerencia de mejora">Sugerencia de mejora</option>
+                <option value="Fallo o error">Fallo o error</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fb-msg">Cuéntame qué tal la prueba</label>
+            <textarea id="fb-msg" name="message" placeholder="Qué probaste, qué te gustó y qué cambiarías..."></textarea>
+          </div>
+
+          <div class="feedback-actions">
+            <button type="button" class="btn-primary" id="fb-copy">Copiar para WhatsApp o correo</button>
+            <button type="submit" class="btn-secondary">Abrir en mi correo</button>
+          </div>
+          <p class="feedback-status" id="fb-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Pulso</strong> — FolioCrítico v1.0.0 y Detectame v3.3 (edición de evaluación)</p>
+      <p>Software local para escritores en español</p>
+    </div>
+  </footer>
+
+  <!-- Image Lightbox Modal -->
+  <dialog class="modal" id="img-modal" closedby="any" aria-labelledby="img-modal-title">
+    <div class="modal-bar">
+      <h3 id="img-modal-title">Captura</h3>
+      <form method="dialog">
+        <button type="submit" class="btn-sm">Cerrar</button>
+      </form>
+    </div>
+    <figure class="modal-figure">
+      <img src="" alt="" id="img-modal-pic" width="1360" height="850">
+      <figcaption id="img-modal-cap"></figcaption>
+    </figure>
+  </dialog>
+
+  <!-- In-Page PDF Reader Modal -->
+  <dialog class="modal" id="pdf-modal" closedby="any" aria-labelledby="pdf-modal-title">
+    <div class="modal-bar">
+      <h3 id="pdf-modal-title">Manual PDF</h3>
+      <div class="modal-bar-actions">
+        <a class="btn-sm" id="pdf-modal-ext" href="#" target="_blank" rel="noopener">Abrir en pestaña</a>
+        <form method="dialog">
+          <button type="submit" class="btn-sm btn-sm--fill">Cerrar</button>
+        </form>
+      </div>
+    </div>
+    <iframe class="pdf-frame" id="pdf-modal-frame" title="Visor de manual PDF"></iframe>
+  </dialog>
+
+  <script>
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    /* Show hero video seamlessly as soon as capturas/hero-desk.mp4 exists and loads */
+    const heroVideo = document.getElementById("hero-video");
+    if (heroVideo) {
+      if (reducedMotion.matches) {
+        heroVideo.removeAttribute("autoplay");
+        heroVideo.pause();
+      } else {
+        heroVideo.addEventListener("canplay", () => {
+          heroVideo.classList.add("is-ready");
+        });
+      }
+    }
+
+    /* Scroll reading progress hairline */
+    const progressEl = document.getElementById("scroll-progress");
+    function updateScrollProgress() {
+      const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      progressEl.style.transform = `scaleX(${Math.min(1, Math.max(0, window.scrollY / max))})`;
+    }
+    window.addEventListener("scroll", updateScrollProgress, { passive: true });
+    updateScrollProgress();
+
+    /* Scroll reveals */
+    if (!reducedMotion.matches && "IntersectionObserver" in window) {
+      const revealObs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll(".reveal").forEach((el) => revealObs.observe(el));
+    } else {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
+    }
+
+    /* ==================== LIVE INTERACTIVE PROOF-SHEET ==================== */
+    const DEMO_DATA = {
+      folio: {
+        items: {
+          a: {
+            kicker: "FolioCrítico · Adverbios en -mente",
+            title: "Dos adverbios seguidos frenan el arranque",
+            body: "Acumular «silenciosamente» y «profundamente» en la misma frase resta tensión al inicio del capítulo. Un verbo preciso transmite más fuerza sin explicar la emoción.",
+            m1Label: "Densidad -mente",
+            m1Val: "2,4 % (alto)",
+            m2Label: "Objetivo novela",
+            m2Val: "< 0,9 %",
+            rewrites: [
+              { label: "Opción directa", text: "La lluvia golpeaba la pizarra mientras Anselmo vigilaba la puerta del café." },
+              { label: "Opción atmosférica", text: "La lluvia caía sobre la pizarra con insistencia de funcionario; dentro, Anselmo no quitaba ojo a la puerta." }
+            ]
+          },
+          b: {
+            kicker: "FolioCrítico · Raya de diálogo y acotación",
+            title: "Guion corto y verbo de habla redundante",
+            body: "El borrador usa guion corto (-) en vez de raya editorial (—) y repite «dijo en voz baja» cuando el contexto ya marca el susurro.",
+            m1Label: "Tipografía RAE",
+            m1Val: "Raya —",
+            m2Label: "Acción en taller",
+            m2Val: "Corrección exacta",
+            rewrites: [
+              { label: "Con raya editorial", text: "—Si ese hombre vuelve a mirar el reloj —murmuró Anselmo—, pido otro anís." }
+            ]
+          }
+        }
+      },
+      detectame: {
+        items: {
+          c: {
+            kicker: "Detectame · Giro de IA (4,8× sobre base humana)",
+            title: "«Tejiendo un tapiz» y «cabe destacar»",
+            body: "Ambas fórmulas aparecen casi cinco veces más en prosa generada por modelos que en nuestra base de novela española anterior a 2022. Detectame nunca cambia tu texto: propone salidas humanas.",
+            m1Label: "Frecuencia en IA",
+            m1Val: "4,8× humana",
+            m2Label: "Percentil humano",
+            m2Val: "p98 (alerta)",
+            rewrites: [
+              { label: "Propuesta 1 · Seca", text: "La lluvia caía sin ganas sobre los tejados de pizarra. Aquella tarde de noviembre no pintaba bien." },
+              { label: "Propuesta 2 · Irónica", text: "Llovía sobre la pizarra con una constancia casi administrativa. Nadie esperaba una inspección a esas horas." },
+              { label: "Propuesta 3 · Clásica", text: "El aguacero amortiguaba la calle entera; en el café, la tarde de noviembre se hacía larga." }
+            ]
+          },
+          d: {
+            kicker: "Detectame · Estilo propio respetado",
+            title: "Frase irónica reconocida como humana",
+            body: "La comparación con una inspección de Hacienda y el remate corto encajan en el percentil normal de novela española. Detectame no confunde la ironía con escritura automática.",
+            m1Label: "Señal de IA",
+            m1Val: "Menos del 1 %",
+            m2Label: "Veredicto",
+            m2Val: "Voz humana",
+            rewrites: []
+          }
+        }
+      }
+    };
+
+    let demoMode = "folio";
+    let selectedKey = "a";
+    const appliedRewrites = {};
+
+    const proseEl = document.querySelector("[data-demo-prose]");
+    const inspectorEl = document.querySelector("[data-demo-inspector]");
+    const modeBtns = Array.from(document.querySelectorAll("[data-demo-mode]"));
+
+    function renderProse() {
+      if (demoMode === "folio") {
+        const textA = appliedRewrites.a || "La lluvia caía silenciosamente sobre los tejados mientras Anselmo observaba profundamente la puerta del café.";
+        const textB = appliedRewrites.b || "-Si ese hombre vuelve a mirar el reloj -dijo Anselmo en voz baja-, pido otro anís.";
+        proseEl.innerHTML = `
+          <p><button type="button" class="mark-btn ${appliedRewrites.a ? "mark-fixed" : "mark-btn--folio"}" data-key="a" aria-current="${selectedKey === "a"}">${textA}</button> Al fondo de la barra, el camarero secaba la misma copa por tercera vez.</p>
+          <p><button type="button" class="mark-btn ${appliedRewrites.b ? "mark-fixed" : "mark-btn--folio"}" data-key="b" aria-current="${selectedKey === "b"}">${textB}</button></p>
+        `;
+      } else {
+        const textC = appliedRewrites.c || "La lluvia caía sobre los tejados de pizarra, tejiendo un tapiz de melancolía; cabe destacar que aquella tarde de noviembre no era una tarde cualquiera.";
+        const textD = "En el fondo de la barra, el camarero miraba el reloj como quien espera una inspección de Hacienda con retraso.";
+        proseEl.innerHTML = `
+          <p><button type="button" class="mark-btn ${appliedRewrites.c ? "mark-fixed" : "mark-btn--detectame"}" data-key="c" aria-current="${selectedKey === "c"}">${textC}</button></p>
+          <p><button type="button" class="mark-btn mark-fixed" data-key="d" aria-current="${selectedKey === "d"}">${textD}</button></p>
+        `;
+      }
+
+      proseEl.querySelectorAll("[data-key]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedKey = btn.dataset.key;
+          renderProse();
+          renderInspector();
+        });
+      });
+    }
+
+    function renderInspector() {
+      const item = DEMO_DATA[demoMode].items[selectedKey];
+      if (!item) return;
+
+      const isRed = demoMode === "detectame" && selectedKey === "c";
+      const rewritesHtml = item.rewrites.length
+        ? `<div class="rewrite-list">${item.rewrites.map((r, i) => `
+            <button type="button" class="rewrite-option" data-apply="${i}">
+              <span class="rewrite-label">${r.label} · Pulsar para aplicar</span>
+              ${r.text}
+            </button>
+          `).join("")}</div>`
+        : `<p class="inspector-body"><strong>Sin cambios necesarios.</strong> El fragmento conserva el pulso humano del autor.</p>`;
+
+      inspectorEl.innerHTML = `
+        <div>
+          <p class="inspector-tag ${isRed ? "inspector-tag--red" : ""}">${item.kicker}</p>
+          <h3 class="inspector-heading">${item.title}</h3>
+          <p class="inspector-body">${item.body}</p>
+          <div class="inspector-metrics">
+            <div class="metric-pill"><span>${item.m1Label}</span><strong>${item.m1Val}</strong></div>
+            <div class="metric-pill"><span>${item.m2Label}</span><strong>${item.m2Val}</strong></div>
+          </div>
+          ${rewritesHtml}
+        </div>
+        <div class="inspector-foot">
+          <span>Demostración interactiva</span>
+          <button type="button" class="reset-btn" data-reset>Restaurar texto</button>
+        </div>
+      `;
+
+      inspectorEl.querySelectorAll("[data-apply]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const choice = item.rewrites[Number(btn.dataset.apply)];
+          if (choice) {
+            appliedRewrites[selectedKey] = choice.text;
+            renderProse();
+          }
+        });
+      });
+
+      const resetBtn = inspectorEl.querySelector("[data-reset]");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          delete appliedRewrites.a;
+          delete appliedRewrites.b;
+          delete appliedRewrites.c;
+          renderProse();
+        });
+      }
+    }
+
+    modeBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        demoMode = btn.dataset.demoMode;
+        selectedKey = demoMode === "folio" ? "a" : "c";
+        modeBtns.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        renderProse();
+        renderInspector();
+      });
+    });
+
+    renderProse();
+    renderInspector();
+
+    /* ==================== INTERACTIVE GALLERIES (AUTO-ADVANCE + TILT + LIGHTBOX) ==================== */
+    const imgModal = document.getElementById("img-modal");
+    const imgModalPic = document.getElementById("img-modal-pic");
+    const imgModalTitle = document.getElementById("img-modal-title");
+    const imgModalCap = document.getElementById("img-modal-cap");
+
+    function openImageModal(src, title, desc) {
+      imgModalPic.src = src;
+      imgModalPic.alt = title;
+      imgModalTitle.textContent = title;
+      imgModalCap.textContent = desc;
+      imgModal.showModal();
+    }
+
+    document.querySelectorAll("[data-contact-gallery]").forEach((gallery) => {
+      const plateFrame = gallery.querySelector("[data-plate-frame]");
+      const plateImg = gallery.querySelector("[data-plate-img]");
+      const plateCap = gallery.querySelector("[data-plate-cap]");
+      const plateZoom = gallery.querySelector("[data-plate-zoom]");
+      const progressFill = gallery.querySelector("[data-plate-progress]");
+      const autoBtn = gallery.querySelector("[data-plate-auto]");
+      const items = Array.from(gallery.querySelectorAll(".screen-tab"));
+
+      let idx = 0;
+      let manualPaused = false;
+      let hoverPaused = false;
+      const DURATION = 5200;
+      let elapsed = 0;
+      let lastTick = performance.now();
+
+      function showIndex(nextIdx, animateImg = true) {
+        idx = (nextIdx + items.length) % items.length;
+        const btn = items[idx];
+        items.forEach((b, i) => b.setAttribute("aria-pressed", String(i === idx)));
+        if (animateImg && !reducedMotion.matches) {
+          plateImg.classList.remove("is-switching");
+          void plateImg.offsetWidth;
+          plateImg.classList.add("is-switching");
+        }
+        plateImg.src = btn.dataset.src;
+        plateImg.alt = btn.dataset.title;
+        plateCap.innerHTML = "";
+        const strong = document.createElement("strong");
+        strong.textContent = btn.dataset.title + ": ";
+        plateCap.append(strong, document.createTextNode(btn.dataset.desc));
+        elapsed = 0;
+      }
+
+      items.forEach((btn, i) => btn.addEventListener("click", () => showIndex(i, true)));
+
+      if (autoBtn) {
+        autoBtn.addEventListener("click", () => {
+          manualPaused = !manualPaused;
+          autoBtn.setAttribute("aria-pressed", String(manualPaused));
+          autoBtn.textContent = manualPaused ? "Reanudar pase" : "Pausar pase";
+        });
+      }
+
+      gallery.addEventListener("mouseenter", () => { hoverPaused = true; });
+      gallery.addEventListener("mouseleave", () => { hoverPaused = false; });
+
+      if (plateFrame && !reducedMotion.matches) {
+        plateFrame.addEventListener("pointermove", (e) => {
+          const r = plateFrame.getBoundingClientRect();
+          const rx = ((e.clientY - r.top) / r.height - 0.5) * -3;
+          const ry = ((e.clientX - r.left) / r.width - 0.5) * 4;
+          plateFrame.style.transform = `perspective(1200px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        });
+        plateFrame.addEventListener("pointerleave", () => {
+          plateFrame.style.transform = "perspective(1200px) rotateX(0deg) rotateY(0deg)";
+        });
+      }
+
+      function tick(now) {
+        const dt = Math.min(100, now - lastTick);
+        lastTick = now;
+        if (!reducedMotion.matches && !manualPaused && !hoverPaused && !document.hidden) {
+          elapsed += dt;
+          if (progressFill) {
+            progressFill.style.transform = `scaleX(${Math.min(1, elapsed / DURATION)})`;
+          }
+          if (elapsed >= DURATION) {
+            showIndex(idx + 1, true);
+          }
+        }
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+
+      const zoom = () => {
+        const btn = items[idx];
+        if (btn) openImageModal(btn.dataset.src, btn.dataset.title, btn.dataset.desc);
+      };
+      plateZoom.addEventListener("click", zoom);
+      plateImg.addEventListener("click", zoom);
+    });
+
+    /* ==================== IN-PAGE PDF READER ==================== */
+    const pdfModal = document.getElementById("pdf-modal");
+    const pdfTitle = document.getElementById("pdf-modal-title");
+    const pdfFrame = document.getElementById("pdf-modal-frame");
+    const pdfExt = document.getElementById("pdf-modal-ext");
+
+    document.querySelectorAll("[data-pdf-open]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const url = btn.dataset.pdfOpen;
+        pdfTitle.textContent = btn.dataset.pdfTitle || "Manual PDF";
+        pdfFrame.src = url;
+        pdfExt.href = url;
+        pdfModal.showModal();
+      });
+    });
+
+    pdfModal.addEventListener("close", () => {
+      pdfFrame.removeAttribute("src");
+    });
+
+    /* ==================== BETA FEEDBACK COMPOSER ==================== */
+    const FEEDBACK_EMAIL = ""; // Opcional: pon aquí tu correo para rellenar el destinatario automáticamente
+    const fbForm = document.getElementById("feedback-form");
+    const fbApp = document.getElementById("fb-app");
+    const fbType = document.getElementById("fb-type");
+    const fbMsg = document.getElementById("fb-msg");
+    const fbCopy = document.getElementById("fb-copy");
+    const fbStatus = document.getElementById("fb-status");
+
+    function buildFeedbackText() {
+      const body = fbMsg.value.trim();
+      if (!body) return "";
+      return `[Pulso Beta · ${fbApp.value} · ${fbType.value}]\n\n${body}`;
+    }
+
+    if (fbCopy) {
+      fbCopy.addEventListener("click", async () => {
+        const text = buildFeedbackText();
+        if (!text) {
+          fbStatus.textContent = "Escribe primero tu comentario arriba.";
+          fbMsg.focus();
+          return;
+        }
+        try {
+          await navigator.clipboard.writeText(text);
+          fbStatus.textContent = "Comentario copiado. Ya puedes pegarlo en WhatsApp o correo.";
+        } catch {
+          fbStatus.textContent = "No se pudo copiar automáticamente; selecciona el texto y cópialo.";
+        }
+      });
+    }
+
+    if (fbForm) {
+      fbForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const text = buildFeedbackText();
+        if (!text) {
+          fbStatus.textContent = "Escribe primero tu comentario arriba.";
+          fbMsg.focus();
+          return;
+        }
+        const subject = encodeURIComponent(`Feedback Pulso Beta — ${fbApp.value} (${fbType.value})`);
+        const body = encodeURIComponent(text);
+        window.location.href = `mailto:${FEEDBACK_EMAIL}?subject=${subject}&body=${body}`;
+        fbStatus.textContent = "Abriendo tu cliente de correo con el mensaje preparado.";
+      });
+    }
+  </script>
+</body>
+</html>
