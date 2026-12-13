@@ -22,12 +22,108 @@
 
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141516'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23eabe7c' stroke-width='3.5'/%3E%3Cpath d='M16 34c8-2 12 4 16 12 4-8 8-14 16-12' fill='none' stroke='%23ffffff' stroke-width='3.5'/%3E%3C/svg%3E">
 
+    <!-- Tipografías editoriales: Cormorant Garamond (display) + Plus Jakarta Sans (interfaz y lectura) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap">
+
     <!-- CSS original de Luther (StyleShout) -->
     <link rel="stylesheet" href="css/vendor.css">
     <link rel="stylesheet" href="css/styles.css">
 
     <style>
-      /* Ajustes mínimos sobre Luther para vídeo, capturas 16:10 y galerada interactiva */
+      /* Tipografía editorial refinada y ritmo vertical equilibrado sobre Luther */
+      :root {
+        --font-1: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-2: "Cormorant Garamond", Georgia, serif;
+      }
+
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      h1, .h1, h2, .h2, h3, .h3, .text-huge-title {
+        font-weight: 500;
+        letter-spacing: -0.012em;
+      }
+
+      .h1 {
+        line-height: 1.16;
+      }
+
+      .text-pretitle {
+        font-family: var(--font-1);
+        font-weight: 500;
+        letter-spacing: 0.24em;
+      }
+
+      .s-intro .text-huge-title {
+        font-weight: 400;
+        font-size: clamp(4.8rem, 6.1vw, 8.8rem);
+        line-height: 1.04;
+        letter-spacing: -0.018em;
+      }
+
+      .s-intro .text-huge-title em {
+        font-style: italic;
+        font-weight: 400;
+        color: var(--color-1);
+      }
+
+      /* Ritmo vertical homogéneo entre bloques */
+      .s-about {
+        padding-top: 9.6rem;
+        padding-bottom: 8rem;
+      }
+
+      .about-info__text {
+        padding: 0 3vw 0 5.6rem;
+        margin-left: 0;
+      }
+
+      @media screen and (max-width: 1000px) {
+        .about-info__text {
+          padding: 3.6rem 0 0 0;
+        }
+      }
+
+      .about-expertise {
+        padding-top: 8.8rem;
+      }
+
+      .about-expertise .skills-list {
+        font-weight: 400;
+        line-height: 1.35;
+      }
+
+      .about-timelines {
+        padding-top: 7.2rem;
+      }
+
+      .s-works {
+        padding-top: 9.6rem;
+        padding-bottom: 8.8rem;
+      }
+
+      .folio-list {
+        margin-top: 4.8rem;
+      }
+
+      .contact-top {
+        padding-top: 9.6rem;
+      }
+
+      .contact-bottom {
+        margin-top: 5.2rem;
+        padding-bottom: 5.2rem;
+      }
+
+      .s-footer {
+        padding-top: 3.2rem;
+        padding-bottom: 5.6rem;
+      }
+
       .intro-video-bg {
         position: absolute;
         inset: 0;
@@ -58,11 +154,6 @@
       .intro-scrolldown {
         position: relative;
         z-index: 2;
-      }
-
-      .s-intro .text-huge-title {
-        font-size: clamp(4.2rem, 5.4vw, 7.8rem);
-        line-height: 1.08;
       }
 
       .intro-social a {
@@ -120,8 +211,8 @@
 
       /* Galerada interactiva integrada en la estética oscura de Luther */
       .versalia-demo {
-        margin-top: var(--vspace-3);
-        padding-top: var(--vspace-2);
+        margin-top: 8.8rem;
+        padding-top: 7.2rem;
         border-top: 1px solid var(--color-border);
       }
 
@@ -173,9 +264,9 @@
 
       .demo-prose {
         font-family: var(--font-2);
-        font-size: 2.1rem;
-        line-height: 1.75;
-        color: rgba(255, 255, 255, 0.88);
+        font-size: 2.35rem;
+        line-height: 1.72;
+        color: rgba(255, 255, 255, 0.9);
       }
 
       .demo-prose p {
@@ -263,7 +354,7 @@
         text-transform: none;
         letter-spacing: normal;
         font-family: var(--font-2);
-        font-size: 1.6rem;
+        font-size: 1.9rem;
         font-weight: 400;
         background: rgba(255, 255, 255, 0.03);
         border: 1px solid var(--color-border);
@@ -288,8 +379,8 @@
       }
 
       .trust-note {
-        margin-top: 2.4rem;
-        padding: 2rem 2.4rem;
+        margin-top: 3.6rem;
+        padding: 2.2rem 2.6rem;
         border-left: 2px solid var(--color-1);
         background: rgba(255, 255, 255, 0.025);
         font-size: 1.55rem;
@@ -301,9 +392,9 @@
       }
 
       .sha-box {
-        margin-top: 1.6rem;
+        margin: 3.6rem 0 4.4rem;
         border: 1px solid var(--color-border);
-        padding: 1.2rem 1.8rem;
+        padding: 1.4rem 2rem;
       }
 
       .sha-box summary {
@@ -454,7 +545,7 @@
                             Versalia. <br>
                             Dos programas locales <br>
                             para revisar tus libros <br>
-                            sin perder tu voz.
+                            <em>sin perder tu voz.</em>
                         </h1>
                     </div>
 
