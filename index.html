@@ -1055,6 +1055,96 @@
       }
     }
 
+    .trust-banner {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      border-radius: var(--r-md);
+      background-color: var(--prussian-tint);
+      border: 1px solid rgba(22, 50, 91, 0.14);
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-2);
+    }
+
+    .trust-banner svg {
+      inline-size: 20px;
+      block-size: 20px;
+      color: var(--prussian);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .trust-banner strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .checksum-details {
+      margin-top: 18px;
+      border-radius: var(--r-md);
+      background-color: var(--paper);
+      border: 1px solid var(--line);
+      padding: 0 16px;
+    }
+
+    .checksum-details summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-block: 13px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--prussian);
+      cursor: pointer;
+    }
+
+    .checksum-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .checksum-details summary::after {
+      content: "+";
+      font-size: 18px;
+      font-weight: 400;
+    }
+
+    .checksum-details[open] summary::after {
+      content: "−";
+    }
+
+    .checksum-list {
+      margin: 0;
+      padding: 0 0 16px;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+
+    .checksum-list strong {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .checksum-list code {
+      display: block;
+      word-break: break-all;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      background-color: var(--white);
+      border: 1px solid var(--line);
+      color: var(--ink);
+    }
+
     .file-ledger {
       border-top: 1px solid var(--line-strong);
     }
@@ -1675,7 +1765,15 @@
         </div>
 
         <div class="release-grid">
-          <div class="file-ledger">
+          <div>
+            <div class="trust-banner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              <div>
+                <strong>Descarga limpia y sin instaladores ocultos.</strong> Los archivos se sirven directamente desde GitHub Releases y funcionan 100 % en local. Como es una beta privada que aún no lleva certificado comercial de pago de Microsoft, Windows puede mostrar el aviso azul de editor no registrado: es completamente normal (pulsa <strong>Más información → Ejecutar de todas formas</strong>).
+              </div>
+            </div>
+
+            <div class="file-ledger">
             <div class="file-row">
               <div>
                 <span class="file-name">FolioCrítico para Windows</span>
@@ -1727,6 +1825,25 @@
                 <a class="btn-sm" href="./Manual-Detectame.pdf" download>Guardar PDF</a>
               </div>
             </div>
+          </div>
+
+            <details class="checksum-details">
+              <summary>Verificar integridad de los instaladores (huellas SHA-256)</summary>
+              <ul class="checksum-list">
+                <li>
+                  <strong>FolioCritico-Beta-Setup-1.0.0.exe (Windows)</strong>
+                  <code>b6768b783ff28c670e2d5aec4686ddc51ac84af840397674e741e23c3a16d6ea</code>
+                </li>
+                <li>
+                  <strong>Detectame-Prueba-7dias-3.3.0.exe (Windows)</strong>
+                  <code>545d80c093c10222ec64a028c0faae07a85f72c6a52c545cb42203c5d8dc315e</code>
+                </li>
+                <li>
+                  <strong>Detectame-Prueba-7dias-3.3.4.apk (Android)</strong>
+                  <code>50df53557af289e221075a55173f6e191e77c6874d7b75688d56d36656ba6d64</code>
+                </li>
+              </ul>
+            </details>
           </div>
 
           <aside class="notes-box">
