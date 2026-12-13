@@ -1,6 +1,6 @@
-# Pulso — Software local para escritores en español
+# Versalia — Software local para escritores en español
 
-> Pulso es una suite de dos aplicaciones locales independientes creadas por Óscar Montejo para escritores, novelistas y editores en lengua española: **FolioCrítico** (informe editorial y taller de mejora) y **Detectame** (detector explicable de IA frente a literatura humana).
+> Versalia es una suite de dos aplicaciones locales independientes creadas por Óscar Montejo para escritores, novelistas y editores en lengua española: **FolioCrítico** (informe editorial y taller de mejora) y **Detectame** (detector explicable de IA frente a literatura humana).
 
 ## Qué hace cada aplicación
 
@@ -18,7 +18,7 @@
 
 ## Privacidad y modelo de ejecución
 - Ambas aplicaciones se ejecutan en local en el equipo del escritor.
-- Los manuscritos inéditos no se suben a servidores propios de Pulso ni se utilizan para entrenar modelos de IA.
+- Los manuscritos inéditos no se suben a servidores propios de Versalia ni se utilizan para entrenar modelos de IA.
 - La conexión con proveedores externos de IA es opcional y usa exclusivamente la clave privada del usuario.
 
 ## Documentación disponible
