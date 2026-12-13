@@ -175,37 +175,50 @@
     const ssViewAnimate = function() {
 
         const blocks = document.querySelectorAll("[data-animate-block]");
+        if (!blocks.length) return;
 
-        window.addEventListener("scroll", viewportAnimation);
+        function revealBlock(current) {
+            if (current.classList.contains("ss-animated")) return;
+            current.classList.add("ss-animated");
+            anime({
+                targets: current.querySelectorAll("[data-animate-el]"),
+                opacity: [0, 1],
+                translateY: [60, 0],
+                delay: anime.stagger(180, {start: 80}),
+                duration: 700,
+                easing: 'easeInOutCubic'
+            });
+        }
 
-        function viewportAnimation() {
-
-            let scrollY = window.pageYOffset;
-
+        function checkVisible() {
+            const vh = window.innerHeight;
             blocks.forEach(function(current) {
-
-                const viewportHeight = window.innerHeight;
-                const triggerTop = (current.offsetTop + (viewportHeight * .2)) - viewportHeight;
-                const blockHeight = current.offsetHeight;
-                const blockSpace = triggerTop + blockHeight;
-                const inView = scrollY > triggerTop && scrollY <= blockSpace;
-                const isAnimated = current.classList.contains("ss-animated");
-
-                if (inView && (!isAnimated)) {
-                    anime({
-                        targets: current.querySelectorAll("[data-animate-el]"),
-                        opacity: [0, 1],
-                        translateY: [100, 0],
-                        delay: anime.stagger(400, {start: 200}),
-                        duration: 800,
-                        easing: 'easeInOutCubic',
-                        begin: function(anim) {
-                            current.classList.add("ss-animated");
-                        }
-                    });
+                if (current.classList.contains("ss-animated")) return;
+                const rect = current.getBoundingClientRect();
+                if (rect.top < vh * 0.92 && rect.bottom > 0) {
+                    revealBlock(current);
                 }
             });
         }
+
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        revealBlock(entry.target);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.05 });
+
+            blocks.forEach(function(block) {
+                observer.observe(block);
+            });
+        }
+
+        window.addEventListener("scroll", checkVisible, { passive: true });
+        window.addEventListener("hashchange", checkVisible);
+        window.addEventListener("load", checkVisible);
 
     }; // end ssViewAnimate
 
@@ -213,6 +226,8 @@
    /* Swiper
     * ------------------------------------------------------ */ 
     const ssSwiper = function() {
+
+        if (!document.querySelector('.swiper-container')) return;
 
         const mySwiper = new Swiper('.swiper-container', {
 
