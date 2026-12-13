@@ -1,6 +1,6 @@
 # Versalia — Software local para escritores en español
 
-> Versalia es una suite de dos aplicaciones locales independientes creadas por Óscar Montejo para escritores, novelistas y editores en lengua española: **FolioCrítico** (informe editorial y taller de mejora) y **Detectame** (detector explicable de IA frente a literatura humana).
+> Versalia es una suite de dos aplicaciones locales independientes para escritores, novelistas y editores en lengua española: **FolioCrítico** (informe editorial y taller de mejora) y **Detectame** (detector explicable de IA frente a literatura humana).
 
 ## Qué hace cada aplicación
 
