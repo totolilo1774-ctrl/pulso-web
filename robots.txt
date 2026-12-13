@@ -17,4 +17,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://pulso-editorial.vercel.app/sitemap.xml
+Sitemap: https://versalia.vercel.app/sitemap.xml
