@@ -1320,10 +1320,32 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px 24px;
+      gap: 14px 28px;
     }
 
     .footer-inner p { margin: 0; }
+
+    .footer-legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .footer-legal-links a {
+      color: var(--ink-2);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 150ms ease;
+    }
+
+    .footer-legal-links a:hover {
+      color: var(--prussian);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
 
     /* Native Modals (Image Lightbox + PDF Reader) */
     dialog.modal {
@@ -1796,8 +1818,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p><strong>Pulso</strong> — FolioCrítico v1.0.0 y Detectame v3.3 (edición de evaluación)</p>
-      <p>Software local para escritores en español</p>
+      <p><strong>Pulso</strong> — FolioCrítico v1.0.0 y Detectame v3.3 · Óscar Montejo</p>
+      <nav aria-label="Enlaces legales">
+        <ul class="footer-legal-links">
+          <li><a href="./legal.html#aviso-legal">Aviso legal</a></li>
+          <li><a href="./legal.html#privacidad">Privacidad</a></li>
+          <li><a href="./legal.html#cookies">Cookies</a></li>
+          <li><a href="./legal.html#condiciones">Condiciones Beta (7 días)</a></li>
+        </ul>
+      </nav>
     </div>
   </footer>
 
