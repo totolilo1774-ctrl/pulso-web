@@ -1,4 +1,27 @@
 (function () {
+  // 0. Barra de progreso de lectura (Ficha 7)
+  const progressBar = document.querySelector('[data-reading-progress]');
+  if (progressBar) {
+    let ticking = false;
+    const updateProgress = () => {
+      const footer = document.querySelector('.s-footer');
+      const footerHeight = footer ? footer.offsetHeight : 0;
+      const total = Math.max(1, document.documentElement.scrollHeight - window.innerHeight - footerHeight);
+      const ratio = Math.min(1, Math.max(0, window.scrollY / total));
+      progressBar.style.transform = `scaleX(${ratio})`;
+      ticking = false;
+    };
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateProgress);
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    updateProgress();
+  }
+
   // 1. Protección básica anti-bot para enlaces de contacto (evita correo en texto plano en HTML)
   const contactNodes = Array.from(document.querySelectorAll('[data-contact-u][data-contact-d]'));
   contactNodes.forEach((el) => {
